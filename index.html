@@ -4,1242 +4,838 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mercy Nzai | Humanitarian & Climate Action Advocate</title>
+    <title>Mercy Nzai | Field Operations, Community Engagement & Data</title>
+    <meta name="description"
+        content="Mercy Nzai, based in Kilifi County, Kenya: community mobilization, field enumeration, data collection and programme facilitation.">
+    <meta name="theme-color" content="#0f3d3a">
 
-    <!-- Google Fonts -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <!-- Apply saved theme before paint -->
+    <script>
+        document.documentElement.classList.add('js');
+        (function () {
+            var t = localStorage.getItem('theme');
+            if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+        })();
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
-
-    <!-- Custom CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#about">Skip to content</a>
     <!-- Preloader -->
-    <div class="preloader">
+    <div class="preloader" id="preloader" aria-hidden="true">
         <div class="loader">
-            <div class="loader-logo">MN</div>
-            <div class="loader-text">Loading</div>
+            <div class="loader-mark">MN</div>
             <div class="loader-bar"></div>
         </div>
     </div>
 
-    <!-- Progress Bar -->
-    <div class="progress-container">
+    <div class="progress-container" aria-hidden="true">
         <div class="progress-bar" id="progressBar"></div>
     </div>
 
     <!-- Header -->
-    <header class="header">
+    <header class="header" id="header">
         <div class="container header-container">
-            <a href="#" class="logo">
-                <div class="logo-icon">MN</div>
-                Mercy Nzai
+            <a href="#home" class="logo" aria-label="Mercy Nzai, home">
+                <span class="logo-icon">MN</span>
+                <span class="logo-text">Mercy Nzai</span>
             </a>
-            <nav>
+            <nav aria-label="Main">
                 <ul class="nav-menu" id="navMenu">
-                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
-                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                    <li class="nav-item"><a href="#expertise" class="nav-link">Expertise</a></li>
-                    <li class="nav-item"><a href="#campaigns" class="nav-link">Campaigns</a></li>
-                    <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
-                    <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
-                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-                    <button class="theme-toggle" id="themeToggle">
-                        <i class="fas fa-moon"></i>
-                    </button>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#credentials" class="nav-link">Credentials</a></li>
+                    <li><a href="#field" class="nav-link">In the Field</a></li>
+                    <li><a href="#contact" class="nav-link nav-cta">Let's talk</a></li>
                 </ul>
-                <button class="hamburger" id="hamburger">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </button>
             </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="navMenu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-bg">
-            <div class="hero-shape shape-1"></div>
-            <div class="hero-shape shape-2"></div>
-            <div class="hero-shape shape-3"></div>
-            <div id="particles-js"></div>
-        </div>
-        <div class="container hero-container">
-            <div class="hero-content slide-in-left">
-                <span class="hero-subtitle">Humanitarian & Climate Action Advocate</span>
-                <h1 class="hero-title">Empowering Change <span class="typing-text">With Mercy Nzai</span></h1>
-                <p class="hero-description">Dedicated to creating sustainable solutions through advocacy, education, and
-                    community empowerment in gender equality, climate action, and humanitarian initiatives.</p>
-                <div class="hero-btns">
-                    <a href="#campaigns" class="btn"><i class="fas fa-project-diagram"></i> View My Work</a>
-                    <a href="#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+    <main>
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="hero-bg" aria-hidden="true">
+                <span class="blob blob-1"></span>
+                <span class="blob blob-2"></span>
+                <span class="blob blob-3"></span>
+                <span class="grain"></span>
+            </div>
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow reveal"><i class="fas fa-map-marker-alt"></i> Kilifi County, Kenya</p>
+                    <h1 class="hero-title" aria-label="Where communities, data and action meet.">
+                        <span class="w"><span>Where</span></span> <span class="w"><span>communities,</span></span>
+                        <span class="w"><em><span>data</span></em></span> <span class="w"><span>and</span></span>
+                        <span class="w"><span>action</span></span> <span class="w"><span>meet.</span></span>
+                    </h1>
+                    <p class="hero-lead reveal">
+                        I'm <strong>Mercy Nzai</strong>, a community-focused practitioner in field operations,
+                        enumeration, mobilization and programme facilitation, with hands-on work across Kilifi County
+                        and beyond.
+                    </p>
+                    <p class="now reveal"><span class="pulse-dot"></span> Now: mobilizing communities with the UN World Food Forum Kenya Chapter</p>
+                    <div class="hero-btns reveal">
+                        <a href="#experience" class="btn btn-primary"><i class="fas fa-route"></i> See my experience</a>
+                        <a href="#contact" class="btn btn-ghost"><i class="fas fa-paper-plane"></i> Get in touch</a>
+                    </div>
+                    <ul class="hero-tags reveal" aria-label="Focus areas">
+                        <li>Field Operations</li>
+                        <li>Community Engagement</li>
+                        <li>Data Collection &amp; Accountability</li>
+                        <li>Rapporteur</li>
+                        <li>Analytics</li>
+                    </ul>
                 </div>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <div class="stat-number" id="experienceCounter">3+</div>
-                        <div class="stat-text">Years of Experience</div>
+
+                <div class="hero-visual reveal">
+                    <div class="hero-frame">
+                        <img src="assets/field-data-collection.jpeg"
+                            alt="Mercy recording household data on a paper form during fieldwork" width="1200"
+                            height="1600">
                     </div>
-                    <div class="stat-item">
-                        <div class="stat-number" id="projectsCounter">35+</div>
-                        <div class="stat-text">Campaigns Organized</div>
+                    <div class="spin-badge" aria-hidden="true">
+                        <svg viewBox="0 0 120 120">
+                            <defs>
+                                <path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+                            </defs>
+                            <text>
+                                <textPath href="#circ" textLength="272" lengthAdjust="spacing">COMMUNITY • DATA • ACTION •</textPath>
+                            </text>
+                        </svg>
+                        <i class="fas fa-seedling"></i>
                     </div>
-                    <div class="stat-item">
-                        <div class="stat-number" id="clientsCounter">12K+</div>
-                        <div class="stat-text">Lives Impacted</div>
-                    </div>
+                    <div class="float-card fc-1"><i class="fas fa-clipboard-check"></i> Field enumeration</div>
+                    <div class="float-card fc-2"><i class="fas fa-users"></i> Community mobilization</div>
                 </div>
             </div>
-            <div class="hero-image slide-in-right">
-                <div class="hero-img-wrapper">
-                    <div class="hero-img-overlay"></div>
-                    <div class="particles-container">
-                        <div id="particles-tech" class="particles-tech"></div>
+
+            <div class="container">
+                <dl class="stats reveal">
+                    <div class="stat">
+                        <dt>Years in the field</dt>
+                        <dd><span class="count" data-target="4">4</span>+</dd>
                     </div>
-                </div>
-                <div class="floating-card climate card-1">
-                    <div class="icon">
-                        <i class="fas fa-leaf"></i>
+                    <div class="stat">
+                        <dt>Roles &amp; placements</dt>
+                        <dd><span class="count" data-target="9">9</span></dd>
                     </div>
-                    <div class="floating-card-text">
-                        <h3>Climate Activist</h3>
-                        <p>Sustainable Solutions</p>
+                    <div class="stat">
+                        <dt>Youth cohorts facilitated</dt>
+                        <dd><span class="count" data-target="3">3</span></dd>
                     </div>
-                </div>
-                <div class="floating-card humanitarian card-2">
-                    <div class="icon">
-                        <i class="fas fa-hands-helping"></i>
+                    <div class="stat">
+                        <dt>Awards &amp; certificates</dt>
+                        <dd><span class="count" data-target="6">6</span></dd>
                     </div>
-                    <div class="floating-card-text">
-                        <h3>Humanitarian Aid</h3>
-                        <p>Community Support</p>
-                    </div>
-                </div>
-                <div class="floating-card equality card-3">
-                    <div class="icon">
-                        <i class="fas fa-venus-mars"></i>
-                    </div>
-                    <div class="floating-card-text">
-                        <h3>Gender Equality</h3>
-                        <p>Empowering Women</p>
-                    </div>
-                </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Marquee -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>Household engagement</span><span>Beneficiary registration</span><span>Report writing</span>
+                <span>Community mobilization</span><span>Programme implementation</span><span>Data
+                    enumeration</span>
+                <span>Household engagement</span><span>Beneficiary registration</span><span>Report writing</span>
+                <span>Community mobilization</span><span>Programme implementation</span><span>Data
+                    enumeration</span>
             </div>
         </div>
-    </section>
 
-    <!-- About Section -->
-    <section id="about" class="about section">
-        <div class="about-bg">
-            <div class="about-shape about-shape-1"></div>
-            <div class="about-shape about-shape-2"></div>
-        </div>
-        <div class="container">
-            <h2 class="section-title"><span>Who I Am</span>About Me</h2>
-            <div class="about-container">
-                <div class="about-image fade-in">
-                    <div class="about-img-container">
-                        <img src="https://images.unsplash.com/photo-1594708767771-a5f9c2053f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&h=750&q=80"
-                            alt="Mercy Nzai - Humanitarian Advocate">
-                    </div>
-                    <div class="experience-badge">
-                        <div class="experience-number">3+</div>
-                        <div class="experience-text">Years Experience</div>
-                    </div>
+        <!-- About -->
+        <section id="about" class="section about">
+            <div class="container about-grid">
+                <div class="about-media reveal">
+                    <img class="about-img-main" src="assets/community-books.jpeg"
+                        alt="Mercy smiling with a group of children holding colourful books" loading="lazy">
+                    <img class="about-img-sub" src="assets/career-workshop.jpeg"
+                        alt="Mercy facilitating a career-planning workshop for young people" loading="lazy">
+                    <div class="about-note"><i class="fas fa-heart"></i> People first, always.</div>
                 </div>
-                <div class="about-content fade-in">
-                    <h3>Passionate Humanitarian & Environmental Advocate</h3>
-                    <p class="about-text">I'm a dedicated humanitarian worker and climate activist with a strong
-                        commitment to creating sustainable change in communities facing social and environmental
-                        challenges.</p>
-                    <p class="about-text">With over 7 years of experience working across Kenya, I've led initiatives in
-                        gender-based violence prevention, menstrual hygiene management, climate action, and water &
-                        sanitation projects that have positively impacted thousands of lives.</p>
+                <div class="about-copy">
+                    <p class="section-kicker reveal"><b>01</b>About me</p>
+                    <h2 class="section-title reveal">Practical experience, grounded in community.</h2>
+                    <p class="reveal">I'm a community-focused individual with practical experience in field
+                        enumeration, household engagement, community mobilization, beneficiary registration and
+                        programme implementation.</p>
+                    <p class="reveal">My path started on campus as a CampusMeToo Ambassador with ActionAid, moved
+                        through laboratory research at KEFRI, and has since grown into field roles with World Vision
+                        Kenya, the Ministry of Lands' KISIP 2 project, RISE International and the UN World Food Forum
+                        Kenya Chapter.</p>
 
-                    <div class="about-list">
-                        <div class="about-item">
-                            <div class="about-icon">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <div class="about-item-text">
-                                <h4>GBV Activism</h4>
-                                <p>Working to prevent gender-based violence through education, community outreach, and
-                                    support systems for survivors.</p>
-                            </div>
-                        </div>
-                        <div class="about-item">
-                            <div class="about-icon">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <div class="about-item-text">
-                                <h4>Climate Action</h4>
-                                <p>Leading community-based initiatives for environmental conservation, sustainable
-                                    agriculture, and climate resilience.</p>
-                            </div>
-                        </div>
-                        <div class="about-item">
-                            <div class="about-icon">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <div class="about-item-text">
-                                <h4>WASH Programs</h4>
-                                <p>Implementing Water, Sanitation and Hygiene programs in underserved communities to
-                                    improve health outcomes and wellbeing.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <h3>Professional Certifications</h3>
-                    <div class="certifications">
-                        <span class="certification"><i class="fas fa-award"></i> World Youth Parliament for Water
-                            Member</span>
-                        <span class="certification"><i class="fas fa-award"></i> Peace Gong Fellowship</span>
-                        <span class="certification"><i class="fas fa-award"></i> YOUNGO Climate Change Network</span>
-                        <span class="certification"><i class="fas fa-award"></i> Youth Peace & Security Workshop</span>
-                        <span class="certification"><i class="fas fa-award"></i> ActionAid CampusMeToo Ambassador</span>
-                        <span class="certification"><i class="fas fa-award"></i> WASH Program Management (UNICEF)</span>
-                        <span class="certification"><i class="fas fa-award"></i> Women Volunteers for Peace</span>
-                        <span class="certification"><i class="fas fa-award"></i> Climate Action Leadership</span>
-                    </div>
+                    <ul class="competencies">
+                        <li class="reveal">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>Plan, execute and oversee projects from conception to completion.</span>
+                        </li>
+                        <li class="reveal">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Proficient in data enumeration, report writing, documentation and analysis.</span>
+                        </li>
+                        <li class="reveal">
+                            <i class="fas fa-globe-africa"></i>
+                            <span>Sensitive to, and respectful of, diverse cultures and backgrounds.</span>
+                        </li>
+                        <li class="reveal">
+                            <i class="fas fa-comment-dots"></i>
+                            <span>Able to convey complex ideas in a clear and concise manner.</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Expertise Section -->
-    <section id="expertise" class="expertise section">
-        <div class="expertise-bg">
-            <div class="expertise-shape expertise-shape-1"></div>
-            <div class="expertise-shape expertise-shape-2"></div>
-        </div>
-        <div class="container">
-            <h2 class="section-title"><span>Advocacy Areas</span>My Expertise</h2>
-            <div class="expertise-container">
-                <div class="expertise-card fade-in">
-                    <div class="expertise-card-header">
-                        <div class="expertise-card-icon">
-                            <i class="fas fa-venus"></i>
-                        </div>
-                        <h3>Gender Equality</h3>
-                        <p>Empowering women and girls through education and advocacy</p>
+        <!-- Experience -->
+        <section id="experience" class="section experience">
+            <div class="container exp-grid">
+                <aside class="exp-side">
+                    <p class="section-kicker reveal"><b>02</b>Professional experience</p>
+                    <h2 class="section-title reveal">From campus advocacy to the field.</h2>
+                    <p class="exp-intro reveal">Four years, nine roles and placements, moving from student advocacy and
+                        lab research into community-facing programme work.</p>
+                    <div class="filters reveal" role="group" aria-label="Filter experience">
+                        <button class="filter active" data-filter="all">All <span class="fc"></span></button>
+                        <button class="filter" data-filter="community">Community <span class="fc"></span></button>
+                        <button class="filter" data-filter="data">Data &amp; Research <span class="fc"></span></button>
+                        <button class="filter" data-filter="advocacy">Advocacy <span class="fc"></span></button>
                     </div>
-                    <div class="expertise-card-body">
-                        <div class="expertise-items">
-                            <div class="expertise-item">
-                                <i class="fas fa-female"></i>
-                                <span>GBV Prevention</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-hand-holding-heart"></i>
-                                <span>Pad Drives</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-school"></i>
-                                <span>Girls' Education</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-heartbeat"></i>
-                                <span>Women's Health</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-comments"></i>
-                                <span>Community Dialogue</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-gavel"></i>
-                                <span>Rights Advocacy</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-users"></i>
-                                <span>Support Networks</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-hand-holding-usd"></i>
-                                <span>Economic Empowerment</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-child"></i>
-                                <span>Safe Spaces</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-briefcase"></i>
-                                <span>Policy Advocacy</span>
-                            </div>
+                </aside>
+                <ol class="timeline" id="timeline">
+                    <li class="t-year" aria-hidden="true">2026</li>
+                    <li class="t-item reveal" data-type="community">
+                        <span class="t-dot" aria-hidden="true"></span>
+                        <article class="t-card">
+                            <header class="t-top">
+                                <span class="t-badge" aria-hidden="true">WFF</span>
+                                <div class="t-title">
+                                    <h3>Outreach and Community Mobilizer <small>Volunteer</small></h3>
+                                    <h4>UN World Food Forum, Kenya Chapter</h4>
+                                </div>
+                                <time class="t-date">Jun 2026 &rarr; Present <em class="live">Current</em></time>
+                            </header>
+                            <ul>
+                                <li>Represent the World Food Forum Kenya Chapter in Kilifi County.</li>
+                                <li>Actively participate in chapter activities.</li>
+                            </ul>
+                            <div class="chips"><span>Outreach</span><span>Mobilization</span><span>Kilifi County</span></div>
+                        </article>
+                    </li>
+                    <li class="t-item reveal" data-type="data">
+                        <span class="t-dot" aria-hidden="true"></span>
+                        <article class="t-card">
+                            <header class="t-top">
+                                <span class="t-badge" aria-hidden="true">EB</span>
+                                <div class="t-title">
+                                    <h3>Inventory Assistant <small>Part-time</small></h3>
+                                    <h4>EcoShop Boutique</h4>
+                                </div>
+                                <time class="t-date">Aug 2026 </time>
+                            </header>
+                            <ul>
+                                <li>Conduct a physical stock count twice a month (Saturdays) and verify it against existing records.</li>
+                            </ul>
+                            <div class="chips"><span>Stock verification</span><span>Record keeping</span></div>
+                        </article>
+                    </li>
+                    <li class="t-item reveal" data-type="community">
+                        <span class="t-dot" aria-hidden="true"></span>
+                        <article class="t-card">
+                            <header class="t-top">
+                                <span class="t-badge" aria-hidden="true">RISE</span>
+                                <div class="t-title">
+                                    <h3>Programme Facilitator <small>Contract</small></h3>
+                                    <h4>RISE International</h4>
+                                </div>
+                                <time class="t-date">Jul 2026 &rarr; Oct 2026 </time>
+                            </header>
+                            <ul>
+                                <li>Facilitated three youth cohorts on a work-ready programme for internship placement opportunities.</li>
+                                <li>Received a Certificate of Facilitation Appreciation.</li>
+                            </ul>
+                            <div class="chips"><span>Facilitation</span><span>Youth development</span><span>Work readiness</span></div>
+                        </article>
+                    </li>
+                    <li class="t-year" aria-hidden="true">2025</li>
+                    <li class="t-item reveal" data-type="community">
+                        <span class="t-dot" aria-hidden="true"></span>
+                        <article class="t-card">
+                            <header class="t-top">
+                                <span class="t-badge" aria-hidden="true">WV</span>
+                                <div class="t-title">
+                                    <h3>Community Based Facilitator</h3>
+                                    <h4>World Vision Kenya, Restore Africa Programme</h4>
+                                </div>
+                                <time class="t-date">Apr 2025 &rarr; Jun 2026 </time>
+                            </header>
+                            <ul>
+                                <li>Mobilized and engaged farmers across Magarini Sub-County in restoration and livelihood activities.</li>
+                            </ul>
+                            <div class="chips"><span>Farmer engagement</span><span>Restoration</span><span>Livelihoods</span></div>
+                        </article>
+                    </li>
+                    <li class="t-item reveal" data-type="data">
+                        <span class="t-dot" aria-hidden="true"></span>
+                        <article class="t-card">
+                            <header class="t-top">
+                                <span class="t-badge" aria-hidden="true">KS</span>
+                                <div class="t-title">
+                                    <h3>KISIP 2 Supervisor <small>Contract</small></h3>
+                                    <h4>Ministry of Lands, Public Works, Housing and Urban Development</h4>
+                                </div>
+                                <time class="t-date">May 2025 </time>
+                            </header>
+                            <ul>
+                                <li>Contracted to supervise data collection for the Kenya Informal Settlements Improvement Project (KISIP 2) in Watamu, Kilifi North Sub-County.</li>
+                            </ul>
+                            <div class="chips"><span>Field supervision</span><span>Data collection</span><span>Watamu</span></div>
+                        </article>
+                    </li>
+                    <li class="t-item reveal" data-type="data">
+                        <span class="t-dot" aria-hidden="true"></span>
+                        <article class="t-card">
+                            <header class="t-top">
+                                <span class="t-badge" aria-hidden="true">WV</span>
+                                <div class="t-title">
+                                    <h3>Support Officer <small>Volunteer</small> &amp; Enumerator <small>Contract</small></h3>
+                                    <h4>World Vision Kenya</h4>
+                                </div>
+                                <time class="t-date">Feb 2025 &rarr; Apr 2025 </time>
+                            </header>
+                            <ul>
+                                <li>Conducted qualitative and quantitative enumeration to support programme planning.</li>
+                                <li>Provided comprehensive support across Magarini Sub-County.</li>
+                            </ul>
+                            <div class="chips"><span>Enumeration</span><span>Qualitative &amp; quantitative</span><span>Magarini</span></div>
+                        </article>
+                    </li>
+                    <li class="t-item reveal" data-type="advocacy">
+                        <span class="t-dot" aria-hidden="true"></span>
+                        <article class="t-card">
+                            <header class="t-top">
+                                <span class="t-badge" aria-hidden="true">WO</span>
+                                <div class="t-title">
+                                    <h3>Grant Writing Volunteer &amp; Advocacy Officer <small>Remote intern</small></h3>
+                                    <h4>Women Volunteers for Peace</h4>
+                                </div>
+                                <time class="t-date">Dec 2024 &rarr; Jun 2026 </time>
+                            </header>
+                            <ul>
+                                <li>Supported and promoted the role of young women and girls at risk in peacebuilding through advocacy within the Lake Region of western Kenya.</li>
+                            </ul>
+                            <div class="chips"><span>Grant writing</span><span>Advocacy</span><span>Peacebuilding</span></div>
+                        </article>
+                    </li>
+                    <li class="t-year" aria-hidden="true">2023</li>
+                    <li class="t-item reveal" data-type="data">
+                        <span class="t-dot" aria-hidden="true"></span>
+                        <article class="t-card">
+                            <header class="t-top">
+                                <span class="t-badge" aria-hidden="true">KF</span>
+                                <div class="t-title">
+                                    <h3>Laboratory Research Intern</h3>
+                                    <h4>Kenya Forestry Research Institute (KEFRI)</h4>
+                                </div>
+                                <time class="t-date">Jan 2023 &rarr; Mar 2023 </time>
+                            </header>
+                            <ul>
+                                <li>Specialized in carbon analytics in soil and seed tests.</li>
+                                <li>Contributed to water testing.</li>
+                            </ul>
+                            <div class="chips"><span>Carbon analytics</span><span>Soil &amp; seed tests</span><span>Water tests</span></div>
+                        </article>
+                    </li>
+                    <li class="t-year" aria-hidden="true">2022</li>
+                    <li class="t-item reveal" data-type="advocacy">
+                        <span class="t-dot" aria-hidden="true"></span>
+                        <article class="t-card">
+                            <header class="t-top">
+                                <span class="t-badge" aria-hidden="true">AA</span>
+                                <div class="t-title">
+                                    <h3>CampusMeToo Ambassador</h3>
+                                    <h4>ActionAid International Kenya</h4>
+                                </div>
+                                <time class="t-date">Nov 2022 &rarr; Jun 2024 </time>
+                            </header>
+                            <ul>
+                                <li>Advocated against sexual harassment of students by staff at Jomo Kenyatta University.</li>
+                            </ul>
+                            <div class="chips"><span>Campus advocacy</span><span>Gender equality</span></div>
+                        </article>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <header class="section-head center">
+                    <p class="section-kicker reveal"><b>03</b>What I bring</p>
+                    <h2 class="section-title reveal">Skills in practice.</h2>
+                </header>
+                <div class="bento">
+                    <article class="b-card b-feature reveal">
+                        <i class="fas fa-people-carry"></i>
+                        <h3>Community engagement</h3>
+                        <p>Household engagement, community mobilization and beneficiary registration, from farmers in
+                            Magarini to youth cohorts and campus communities.</p>
+                        <div class="chips"><span>Mobilization</span><span>Household engagement</span><span>Beneficiary
+                                registration</span><span>Outreach</span></div>
+                    </article>
+                    <article class="b-card reveal">
+                        <i class="fas fa-clipboard-list"></i>
+                        <h3>Data &amp; accountability</h3>
+                        <p>Qualitative and quantitative enumeration, supervising collection teams, documentation and
+                            analysis.</p>
+                    </article>
+                    <article class="b-card reveal">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <h3>Facilitation</h3>
+                        <p>Work-readiness sessions for three youth cohorts, explained in clear, plain language.</p>
+                    </article>
+                    <article class="b-card b-map reveal">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Field footprint</h3>
+                        <ul class="pins">
+                            <li>Magarini Sub-County</li>
+                            <li>Watamu, Kilifi North</li>
+                            <li>Kilifi County</li>
+                            <li>Lake Region, western Kenya</li>
+                        </ul>
+                    </article>
+                    <article class="b-card reveal">
+                        <i class="fas fa-pen-nib"></i>
+                        <h3>Writing &amp; rapporteuring</h3>
+                        <p>Report writing, grant writing and careful documentation of fieldwork and programmes.</p>
+                    </article>
+                    <article class="b-card reveal">
+                        <i class="fas fa-satellite"></i>
+                        <h3>GIS &amp; lab analytics</h3>
+                        <p>GIS for conservation, plus carbon, soil, seed and water testing.</p>
+                    </article>
+                    <article class="b-card b-wide reveal">
+                        <i class="fas fa-balance-scale"></i>
+                        <div>
+                            <h3>Advocacy &amp; inclusion</h3>
+                            <p>CampusMeToo advocacy, peacebuilding for young women and girls at risk, and training in
+                                gender equality, diversity and inclusion in forestry.</p>
                         </div>
-                        <a href="#campaigns" class="expertise-pill">View Gender Projects</a>
-                    </div>
-                </div>
-                <div class="expertise-card climate fade-in delay-2">
-                    <div class="expertise-card-header">
-                        <div class="expertise-card-icon">
-                            <i class="fas fa-seedling"></i>
-                        </div>
-                        <h3>Climate Action</h3>
-                        <p>Creating sustainable environmental initiatives</p>
-                    </div>
-                    <div class="expertise-card-body">
-                        <div class="expertise-items">
-                            <div class="expertise-item">
-                                <i class="fas fa-tree"></i>
-                                <span>Reforestation</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-solar-panel"></i>
-                                <span>Renewable Energy</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-recycle"></i>
-                                <span>Waste Management</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-water"></i>
-                                <span>Water Conservation</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-globe-africa"></i>
-                                <span>Climate Education</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-tractor"></i>
-                                <span>Sustainable Agriculture</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-mountain"></i>
-                                <span>Land Protection</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-fish"></i>
-                                <span>Ocean Conservation</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-lightbulb"></i>
-                                <span>Climate Innovation</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-file-signature"></i>
-                                <span>Climate Policy</span>
-                            </div>
-                        </div>
-                        <a href="#campaigns" class="expertise-pill">View Climate Projects</a>
-                    </div>
-                </div>
-                <div class="expertise-card humanitarian fade-in delay-4">
-                    <div class="expertise-card-header">
-                        <div class="expertise-card-icon">
-                            <i class="fas fa-hands-helping"></i>
-                        </div>
-                        <h3>Humanitarian Aid</h3>
-                        <p>Supporting communities during crises and beyond</p>
-                    </div>
-                    <div class="expertise-card-body">
-                        <div class="expertise-items">
-                            <div class="expertise-item">
-                                <i class="fas fa-house-damage"></i>
-                                <span>Disaster Response</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-faucet"></i>
-                                <span>WASH Programs</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-utensils"></i>
-                                <span>Food Security</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-first-aid"></i>
-                                <span>Health Outreach</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-home"></i>
-                                <span>Shelter Solutions</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-book-reader"></i>
-                                <span>Education Access</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-chart-line"></i>
-                                <span>Recovery Planning</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-people-carry"></i>
-                                <span>Resource Coordination</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-head-side-mask"></i>
-                                <span>Pandemic Response</span>
-                            </div>
-                            <div class="expertise-item">
-                                <i class="fas fa-hands"></i>
-                                <span>Psychosocial Support</span>
-                            </div>
-                        </div>
-                        <a href="#campaigns" class="expertise-pill">View Humanitarian Projects</a>
-                    </div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Campaigns Section -->
-    <section id="campaigns" class="campaigns section">
-        <div class="campaigns-bg">
-            <div class="campaigns-shape campaigns-shape-1"></div>
-            <div class="campaigns-shape campaigns-shape-2"></div>
-        </div>
-        <div class="container">
-            <h2 class="section-title"><span>Making An Impact</span>Featured Campaigns</h2>
-            <div class="campaigns-nav">
-                <button class="campaign-filter active" data-filter="all">All</button>
-                <button class="campaign-filter" data-filter="gender">Gender Equality</button>
-                <button class="campaign-filter" data-filter="climate">Climate Action</button>
-                <button class="campaign-filter" data-filter="humanitarian">Humanitarian</button>
-            </div>
-            <div class="campaigns-grid">
-                <div class="campaign-card fade-in" data-category="gender">
-                    <div class="campaign-img">
-                        <img src="https://images.unsplash.com/photo-1574362848149-11496d93a7c7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=350&q=80"
-                            alt="Dignity for Girls Pad Drive">
-                        <div class="campaign-overlay">
-                            <a href="#" class="campaign-link"><i class="fas fa-link"></i></a>
-                            <a href="#" class="campaign-link"><i class="fas fa-images"></i></a>
-                        </div>
-                    </div>
-                    <div class="campaign-content">
-                        <div class="campaign-tags">
-                            <span class="campaign-tag">Pad Drive</span>
-                            <span class="campaign-tag">Education</span>
-                            <span class="campaign-tag">Girls' Rights</span>
-                        </div>
-                        <h3>Dignity for Girls Pad Drive</h3>
-                        <p>A nationwide initiative distributing menstrual hygiene products to 5,000+ girls in rural
-                            schools, reducing absenteeism and promoting education continuity.</p>
-                    </div>
+        <div class="pattern-band" aria-hidden="true"></div>
+
+        <!-- Credentials -->
+        <section id="credentials" class="section credentials">
+            <div class="container cred-grid">
+                <div>
+                    <header class="section-head">
+                        <p class="section-kicker reveal"><b>04</b>Education</p>
+                        <h2 class="section-title reveal">Learning, formal and applied.</h2>
+                    </header>
+                    <ul class="edu-list">
+                        <li class="reveal">
+                            <span class="edu-date">Aug 2026 &ndash; 2027</span>
+                            <h3>Certificate in Program Management</h3>
+                            <p>European Business Institute of Luxembourg</p>
+                            <em class="live">In progress</em>
+                        </li>
+                        <li class="reveal">
+                            <span class="edu-date">June 2024</span>
+                            <h3>Gender Equality, Diversity and Inclusion in Forestry</h3>
+                            <p>University of Padova</p>
+                        </li>
+                        <li class="reveal">
+                            <span class="edu-date">2019 &ndash; 2024</span>
+                            <h3>Bachelor of Science in Chemistry</h3>
+                            <p>Jomo Kenyatta University of Agriculture and Technology</p>
+                        </li>
+                    </ul>
                 </div>
-                <div class="campaign-card fade-in delay-2" data-category="climate">
-                    <div class="campaign-img">
-                        <img src="https://images.unsplash.com/photo-1621451537984-a5b295380f90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=350&q=80"
-                            alt="Green Schools Initiative">
-                        <div class="campaign-overlay">
-                            <a href="#" class="campaign-link"><i class="fas fa-link"></i></a>
-                            <a href="#" class="campaign-link"><i class="fas fa-images"></i></a>
-                        </div>
-                    </div>
-                    <div class="campaign-content">
-                        <div class="campaign-tags">
-                            <span class="campaign-tag">Climate Education</span>
-                            <span class="campaign-tag">Reforestation</span>
-                            <span class="campaign-tag">Youth Engagement</span>
-                        </div>
-                        <h3>Green Schools Initiative</h3>
-                        <p>Transforming 25 schools into climate action hubs through tree planting, permaculture gardens,
-                            and environmental education, reaching over 10,000 students.</p>
-                    </div>
-                </div>
-                <div class="campaign-card fade-in delay-4" data-category="humanitarian">
-                    <div class="campaign-img">
-                        <img src="https://images.unsplash.com/photo-1593113598332-cd59a0c3a9a4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=350&q=80"
-                            alt="Clean Water Access Project">
-                        <div class="campaign-overlay">
-                            <a href="#" class="campaign-link"><i class="fas fa-link"></i></a>
-                            <a href="#" class="campaign-link"><i class="fas fa-images"></i></a>
-                        </div>
-                    </div>
-                    <div class="campaign-content">
-                        <div class="campaign-tags">
-                            <span class="campaign-tag">WASH</span>
-                            <span class="campaign-tag">Infrastructure</span>
-                            <span class="campaign-tag">Health</span>
-                        </div>
-                        <h3>Clean Water Access Project</h3>
-                        <p>Implementing sustainable water solutions in drought-prone regions through well construction,
-                            rainwater harvesting systems, and community water management training.</p>
-                    </div>
-                </div>
-                <div class="campaign-card fade-in" data-category="gender">
-                    <div class="campaign-img">
-                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=350&q=80"
-                            alt="Women's Safety Network">
-                        <div class="campaign-overlay">
-                            <a href="#" class="campaign-link"><i class="fas fa-link"></i></a>
-                            <a href="#" class="campaign-link"><i class="fas fa-images"></i></a>
-                        </div>
-                    </div>
-                    <div class="campaign-content">
-                        <div class="campaign-tags">
-                            <span class="campaign-tag">GBV Prevention</span>
-                            <span class="campaign-tag">Community Support</span>
-                            <span class="campaign-tag">Advocacy</span>
-                        </div>
-                        <h3>Women's Safety Network</h3>
-                        <p>Creating community-based response systems for gender-based violence, training 200+ community
-                            advocates, and establishing safe spaces for survivors.</p>
-                    </div>
-                </div>
-                <div class="campaign-card fade-in delay-2" data-category="climate">
-                    <div class="campaign-img">
-                        <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=350&q=80"
-                            alt="Coastal Conservation Initiative">
-                        <div class="campaign-overlay">
-                            <a href="#" class="campaign-link"><i class="fas fa-link"></i></a>
-                            <a href="#" class="campaign-link"><i class="fas fa-images"></i></a>
-                        </div>
-                    </div>
-                    <div class="campaign-content">
-                        <div class="campaign-tags">
-                            <span class="campaign-tag">Marine Protection</span>
-                            <span class="campaign-tag">Community Engagement</span>
-                            <span class="campaign-tag">Eco-Tourism</span>
-                        </div>
-                        <h3>Coastal Conservation Initiative</h3>
-                        <p>Protecting marine ecosystems through beach clean-ups, mangrove restoration, and sustainable
-                            fishing practices, while creating alternative livelihoods for coastal communities.</p>
-                    </div>
-                </div>
-                <div class="campaign-card fade-in delay-4" data-category="humanitarian">
-                    <div class="campaign-img">
-                        <img src="https://images.unsplash.com/photo-1617800893815-bb1ba77b6d39?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=350&q=80"
-                            alt="Drought Resilience Program">
-                        <div class="campaign-overlay">
-                            <a href="#" class="campaign-link"><i class="fas fa-link"></i></a>
-                            <a href="#" class="campaign-link"><i class="fas fa-images"></i></a>
-                        </div>
-                    </div>
-                    <div class="campaign-content">
-                        <div class="campaign-tags">
-                            <span class="campaign-tag">Food Security</span>
-                            <span class="campaign-tag">Sustainable Agriculture</span>
-                            <span class="campaign-tag">Capacity Building</span>
-                        </div>
-                        <h3>Drought Resilience Program</h3>
-                        <p>Enhancing food security in arid regions through drought-resistant agriculture, community
-                            grain banks, and farmer training in climate-smart farming techniques.</p>
-                    </div>
+                <div>
+                    <header class="section-head">
+                        <p class="section-kicker reveal"><b>05</b>Awards &amp; certification</p>
+                        <h2 class="section-title reveal">Recognised along the way.</h2>
+                    </header>
+                    <ul class="award-list">
+                        <li class="reveal"><i class="fas fa-trophy"></i>
+                            <div><strong>Member of the Year 2023</strong><span>Jomo Kenyatta University Society of
+                                    Chemists</span></div>
+                        </li>
+                        <li class="reveal"><i class="fas fa-tint"></i>
+                            <div><strong>Certificate of Membership, 2024 &ndash; 2027</strong><span>World Youth
+                                    Parliament for Water</span></div>
+                        </li>
+                        <li class="reveal"><i class="fas fa-hard-hat"></i>
+                            <div><strong>Environmental Management System Certificate</strong><span>The Knights of
+                                    Safety</span></div>
+                        </li>
+                        <li class="reveal"><i class="fas fa-satellite"></i>
+                            <div><strong>Application of GIS in Conservation</strong><span>Regional Centre for Mapping
+                                    of Resources for Development</span></div>
+                        </li>
+                        <li class="reveal"><i class="fas fa-hands-helping"></i>
+                            <div><strong>Certificate of Facilitation Appreciation</strong><span>Relationship Inspiring
+                                    Social Enterprise Organization (RISE)</span></div>
+                        </li>
+                        <li class="reveal"><i class="fas fa-bullhorn"></i>
+                            <div><strong>Certificate of Project Completion</strong><span>Peace Gong Fellowship: "The
+                                    role of inclusive and equitable quality education in fighting climate change among
+                                    youths in Kenya and Zambia"</span></div>
+                        </li>
+                    </ul>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience section">
-        <div class="experience-bg">
-            <div class="exp-shape exp-shape-1"></div>
-            <div class="exp-shape exp-shape-2"></div>
-        </div>
-        <div class="container">
-            <h2 class="section-title"><span>Professional Path</span>My Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item zoom-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">June 2024 - October 2024</span>
-                        <h3>Peace Gong Fellow</h3>
-                        <h4>The Peace Gong Fellowship</h4>
-                        <p>Mobilized communities to participate in climate action campaigns and worked on a project
-                            focused on "The Role of Inclusive and Equitable Quality Education in Fighting Climate Change
-                            Among Youths." Collaborated with international partners on climate advocacy.</p>
-                        <div class="timeline-skills">
-                            <span class="timeline-skill">Climate Action Advocacy</span>
-                            <span class="timeline-skill">Education Initiatives</span>
-                            <span class="timeline-skill">Community Mobilization</span>
-                            <span class="timeline-skill">Project Management</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item zoom-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2024 - Present</span>
-                        <h3>Advocacy and Research Coordinator</h3>
-                        <h4>World Youth Parliament for Water</h4>
-                        <p>Contributing to advocacy strategies and research initiatives, focusing on sustainable water
-                            management and youth-driven policy solutions. Representing Africa in a global network of
-                            young leaders advocating for water sustainability.</p>
-                        <div class="timeline-skills">
-                            <span class="timeline-skill">Water Advocacy</span>
-                            <span class="timeline-skill">Research</span>
-                            <span class="timeline-skill">Youth Engagement</span>
-                            <span class="timeline-skill">Policy Development</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item zoom-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2024 - Present</span>
-                        <h3>Member</h3>
-                        <h4>YOUNGO - UN Climate Change</h4>
-                        <p>Contributing to COP statements in the Official Children and Youth Constituency of the United
-                            Nations Framework Convention on Climate Change (UNFCCC). Engaging in climate action planning
-                            and international collaboration.</p>
-                        <div class="timeline-skills">
-                            <span class="timeline-skill">Climate Action Planning</span>
-                            <span class="timeline-skill">Teamwork</span>
-                            <span class="timeline-skill">International Advocacy</span>
-                            <span class="timeline-skill">Policy Development</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item zoom-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2024 - Present</span>
-                        <h3>Dada Yangu Advocate</h3>
-                        <h4>Dada Yangu Organization</h4>
-                        <p>Working to empower young girls in Kilifi County by promoting education, gender equality, and
-                            breaking barriers to their success. Collaborating, leading campaigns, and driving meaningful
-                            change for the next generation of women and girls.</p>
-                        <div class="timeline-skills">
-                            <span class="timeline-skill">Gender Equality</span>
-                            <span class="timeline-skill">Education</span>
-                            <span class="timeline-skill">Community Engagement</span>
-                            <span class="timeline-skill">Campaign Leadership</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item zoom-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2022 - 2024</span>
-                        <h3>CampusMeToo Ambassador</h3>
-                        <h4>ActionAid International Kenya</h4>
-                        <p>Advocated for the CampusMeToo movement by raising awareness on consent, sexual harassment,
-                            and bystander intervention through educational campaigns, workshops, and policy advocacy in
-                            university settings.</p>
-                        <div class="timeline-skills">
-                            <span class="timeline-skill">Gender-Based Violence</span>
-                            <span class="timeline-skill">Workshop Facilitation</span>
-                            <span class="timeline-skill">Report Writing</span>
-                            <span class="timeline-skill">Teamwork</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item zoom-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2025 - Present</span>
-                        <h3>Support Officer</h3>
-                        <h4>World Vision Kenya</h4>
-                        <p>Assisting different departments with various tasks to support the impactful humanitarian work
-                            being done. Learning the operational aspects of international humanitarian aid and
-                            development.</p>
-                        <div class="timeline-skills">
-                            <span class="timeline-skill">Teamwork</span>
-                            <span class="timeline-skill">Report Writing</span>
-                            <span class="timeline-skill">Humanitarian Aid</span>
-                            <span class="timeline-skill">Operational Support</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item zoom-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2025 - Present</span>
-                        <h3>Grant Writing Volunteer</h3>
-                        <h4>Women Volunteers for Peace (WOVOP)</h4>
-                        <p>Gaining hands-on experience in grant writing and project development, enhancing skills in
-                            persuasive writing, project planning, and collaboration with diverse teams supporting
-                            women-led peace initiatives.</p>
-                        <div class="timeline-skills">
-                            <span class="timeline-skill">Grant Writing</span>
-                            <span class="timeline-skill">Project Development</span>
-                            <span class="timeline-skill">Nonprofit Volunteering</span>
-                            <span class="timeline-skill">Peace Advocacy</span>
-                        </div>
-                    </div>
+        <!-- In the field -->
+        <section id="field" class="section field">
+            <div class="container">
+                <header class="section-head center">
+                    <p class="section-kicker reveal"><b>06</b>In the field</p>
+                    <h2 class="section-title reveal">Moments from the work.</h2>
+                </header>
+                <div class="gallery">
+                    <figure tabindex="0" role="button" aria-label="Enlarge photo" class="g-item g-tall reveal">
+                        <img src="assets/field-data-collection.jpeg" alt="Mercy recording data on a form during fieldwork"
+                            loading="lazy">
+                        <figcaption>Recording household data in the field</figcaption>
+                    </figure>
+                    <figure tabindex="0" role="button" aria-label="Enlarge photo" class="g-item g-wide reveal">
+                        <img src="assets/career-workshop.jpeg" alt="Facilitating a career-planning workshop" loading="lazy">
+                        <figcaption>Facilitating a career-planning workshop</figcaption>
+                    </figure>
+                    <figure tabindex="0" role="button" aria-label="Enlarge photo" class="g-item reveal">
+                        <img src="assets/community-books.jpeg" alt="With children holding colourful books" loading="lazy">
+                        <figcaption>Community engagement with children</figcaption>
+                    </figure>
+                    <figure tabindex="0" role="button" aria-label="Enlarge photo" class="g-item g-tree reveal">
+                        <img src="assets/tree-planting.jpeg"
+                            alt="Mercy kneeling beside a man as they handle young tree seedlings in black planting bags" loading="lazy">
+                        <figcaption>Tree planting in the field</figcaption>
+                    </figure>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="testimonials section">
-        <div class="testimonials-bg">
-            <div class="test-shape test-shape-1"></div>
-            <div class="test-shape test-shape-2"></div>
-        </div>
-        <div class="container">
-            <h2 class="section-title"><span>Partner Feedback</span>Testimonials</h2>
-            <div class="testimonials-container" id="testimonialsSlider">
-                <div class="testimonial-card fade-in">
-                    <div class="testimonial-quote">
-                        <i class="fas fa-quote-left"></i>
-                    </div>
-                    <p class="testimonial-text">Mercy's leadership in our joint climate resilience project transformed
-                        how local communities engage with environmental challenges. Her ability to connect climate
-                        action with gender equality and economic opportunities created sustainable impact that continues
-                        to grow years after the initial intervention.</p>
-                    <div class="testimonial-author">
-                        <div class="author-img">
-                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150&q=80"
-                                alt="Sarah Kimani">
-                        </div>
-                        <div class="author-info">
-                            <h4>Sarah Kimani</h4>
-                            <p>Program Director, UNDP Kenya</p>
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                        </div>
-                    </div>
+        <!-- Contact -->
+        <section id="contact" class="section contact">
+            <div class="container contact-grid">
+                <div class="contact-copy">
+                    <p class="section-kicker reveal"><b>07</b>Contact</p>
+                    <h2 class="section-title reveal">Let's work on something that matters.</h2>
+                    <p class="reveal">Open to field operations, community engagement, enumeration and facilitation
+                        opportunities. References are available on request.</p>
+                    <ul class="contact-list">
+                        <li class="reveal"><i class="fas fa-envelope"></i><a
+                                href="mailto:mercynzai06@gmail.com">mercynzai06@gmail.com</a>
+                            <button type="button" class="copy-btn" id="copyEmail" aria-label="Copy email address"><i class="far fa-copy"></i> Copy</button></li>
+                        <li class="reveal"><i class="fas fa-phone-alt"></i><a href="tel:+254741363074">+254 741 363
+                                074</a></li>
+                        <li class="reveal"><i class="fab fa-linkedin-in"></i><a
+                                href="https://www.linkedin.com/in/mercy-nzai-56436327a" target="_blank"
+                                rel="noopener">linkedin.com/in/mercy-nzai</a></li>
+                        <li class="reveal"><i class="fas fa-map-marker-alt"></i><span>Kilifi County, Kenya</span>
+                        </li>
+                    </ul>
                 </div>
-                <div class="testimonial-card fade-in delay-2">
-                    <div class="testimonial-quote">
-                        <i class="fas fa-quote-left"></i>
+
+                <form id="contactForm" class="contact-form reveal" novalidate>
+                    <div class="form-group">
+                        <label for="name">Your name</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required>
                     </div>
-                    <p class="testimonial-text">Working with Mercy on the Dignity for Girls initiative has been
-                        transformative. Her deep understanding of the complex challenges facing girls in rural
-                        communities, combined with her practical approach to solution design, has made this one of our
-                        most successful partnerships. The impact on school attendance has been remarkable.</p>
-                    <div class="testimonial-author">
-                        <div class="author-img">
-                            <img src="https://images.unsplash.com/photo-1566492031773-4f4e44671857?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150&q=80"
-                                alt="James Odhiambo">
-                        </div>
-                        <div class="author-info">
-                            <h4>James Odhiambo</h4>
-                            <p>Education Director, Ministry of Education</p>
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                        </div>
+                    <div class="form-group">
+                        <label for="email">Your email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
                     </div>
-                </div>
-                <div class="testimonial-card fade-in delay-4">
-                    <div class="testimonial-quote">
-                        <i class="fas fa-quote-left"></i>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this about?">
                     </div>
-                    <p class="testimonial-text">Mercy's coordination of the drought response in Northern Kenya was
-                        exceptional. She navigated complex logistics, community dynamics, and partner relationships with
-                        remarkable skill. Her emphasis on building long-term resilience alongside immediate relief has
-                        become a model for our humanitarian programs.</p>
-                    <div class="testimonial-author">
-                        <div class="author-img">
-                            <img src="https://images.unsplash.com/photo-1594089426440-ab4513b4d0d0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150&q=80"
-                                alt="Amina Hassan">
-                        </div>
-                        <div class="author-info">
-                            <h4>Amina Hassan</h4>
-                            <p>Regional Director, World Food Programme</p>
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star-half-alt"></i>
-                            </div>
-                        </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me a little about your project"
+                            required></textarea>
                     </div>
-                </div>
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Open in my email
+                        app</button>
+                    <p class="form-note" id="formNote" role="status">This opens your email app with the message ready
+                        to send.</p>
+                </form>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-        <div class="contact-bg">
-            <div class="contact-shape contact-shape-1"></div>
-            <div class="contact-shape contact-shape-2"></div>
-        </div>
-        <div class="container">
-            <h2 class="section-title"><span>Get In Touch</span>Contact Me</h2>
-            <div class="contact-container">
-                <div class="contact-info fade-in">
-                    <h3>Let's Collaborate for Change</h3>
-                    <p>I'm always interested in discussing potential collaborations, speaking opportunities, and
-                        partnerships that advance environmental and social causes. Feel free to reach out using the form
-                        or via my contact information.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Location</h4>
-                                <p>Nairobi, Kenya</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Email</h4>
-                                <a href="#contactForm">mercynzai06@gmail.com</a>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone-alt"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Phone</h4>
-                                <a href="tel:+254741363074">+254 741363074</a>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="far fa-calendar-alt"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Availability</h4>
-                                <p>Monday - Friday, 9AM - 5PM</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form-container fade-in">
-                    <form id="contactForm" class="contact-form" action="https://formcarry.com/s/FORMCARRY_ID"
-                        method="POST" accept-charset="UTF-8">
-                        <div class="form-group">
-                            <label for="name" class="form-label">Your Name</label>
-                            <input type="text" id="name" name="name" class="form-control" placeholder="John Doe"
-                                required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email" class="form-label">Your Email</label>
-                            <input type="email" id="email" name="email" class="form-control"
-                                placeholder="john@example.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject" class="form-label">Subject</label>
-                            <input type="text" id="subject" name="subject" class="form-control"
-                                placeholder="Collaboration Inquiry">
-                        </div>
-                        <div class="form-group">
-                            <label for="message" class="form-label">Message</label>
-                            <textarea id="message" name="message" class="form-control"
-                                placeholder="Tell me about your project or inquiry" rows="5" required></textarea>
-                        </div>
-                        <div class="form-check">
-                            <input type="checkbox" id="terms" class="form-check-input" required>
-                            <label for="terms" class="form-check-label">I agree to the terms and privacy policy</label>
-                        </div>
-                        <!-- Hidden input field to prevent spam -->
-                        <input type="hidden" name="_gotcha">
-                        <button type="submit" id="submit-btn" class="btn"><i class="fas fa-paper-plane"></i> Send
-                            Message</button>
-                    </form>
-                </div>
-                <div id="formAlert" class="form-alert">
-                    <div class="alert-content">
-                        <div class="alert-icon">
-                            <i class="fas fa-check-circle success-icon"></i>
-                            <i class="fas fa-times-circle error-icon"></i>
-                        </div>
-                        <div class="alert-message" id="alertMessage"></div>
-                        <button class="alert-close" id="alertClose"><i class="fas fa-times"></i></button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
+    <div class="pattern-band pattern-band--footer" aria-hidden="true"></div>
     <footer class="footer">
-        <div class="footer-bg">
-            <div class="footer-shape footer-shape-1"></div>
-            <div class="footer-shape footer-shape-2"></div>
-        </div>
-        <div class="container footer-container">
-            <div class="footer-brand">
-                <div class="logo footer-logo">
-                    <div class="logo-icon">MN</div>
-                    Mercy Nzai
-                </div>
-                <p class="footer-text">Humanitarian advocate and climate activist dedicated to creating sustainable
-                    change through community empowerment, education, and advocacy.</p>
-                <div class="social-links">
-                    <a href="#" class="social-link">
-                        <i class="fab fa-twitter"></i>
-                    </a>
-                    <a href="#" class="social-link">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="#" class="social-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="#" class="social-link">
-                        <i class="fab fa-youtube"></i>
-                    </a>
-                </div>
+        <div class="wordmark" aria-hidden="true">Mercy Nzai</div>
+        <div class="container footer-inner">
+            <a href="#home" class="logo"><span class="logo-icon">MN</span><span class="logo-text">Mercy Nzai</span></a>
+            <p>&copy; <span id="year">2026</span> Mercy Nzai. Kilifi County, Kenya.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/mercy-nzai-56436327a" target="_blank" rel="noopener"
+                    aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:mercynzai06@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+254741363074" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
             </div>
-            <div>
-                <h3 class="footer-heading">Quick Links</h3>
-                <div class="footer-links">
-                    <a href="#home" class="footer-link"><i class="fas fa-chevron-right"></i> Home</a>
-                    <a href="#about" class="footer-link"><i class="fas fa-chevron-right"></i> About</a>
-                    <a href="#expertise" class="footer-link"><i class="fas fa-chevron-right"></i> Expertise</a>
-                    <a href="#campaigns" class="footer-link"><i class="fas fa-chevron-right"></i> Campaigns</a>
-                    <a href="#contact" class="footer-link"><i class="fas fa-chevron-right"></i> Contact</a>
-                </div>
-            </div>
-            <div>
-                <h3 class="footer-heading">Focus Areas</h3>
-                <div class="footer-links">
-                    <a href="#" class="footer-link"><i class="fas fa-chevron-right"></i> Gender Equality</a>
-                    <a href="#" class="footer-link"><i class="fas fa-chevron-right"></i> Climate Action</a>
-                    <a href="#" class="footer-link"><i class="fas fa-chevron-right"></i> WASH Programs</a>
-                    <a href="#" class="footer-link"><i class="fas fa-chevron-right"></i> Humanitarian Aid</a>
-                    <a href="#" class="footer-link"><i class="fas fa-chevron-right"></i> Community Development</a>
-                </div>
-            </div>
-            <div>
-                <h3 class="footer-heading">Newsletter</h3>
-                <p class="footer-text">Subscribe to receive updates on campaigns, events, and advocacy opportunities.
-                </p>
-                <div class="footer-newsletter">
-                    <form class="newsletter-form">
-                        <input type="email" placeholder="Your Email" class="newsletter-input" required>
-                        <button type="submit" class="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
-                    </form>
-                </div>
-            </div>
-        </div>
-        <div class="copyright">
-            <p>&copy; 2025 Mercy Nzai. All rights reserved.</p>
         </div>
     </footer>
 
-    <!-- Go to Top Button -->
-    <a href="#" class="go-top" id="goTop">
-        <i class="fas fa-arrow-up"></i>
-    </a>
+    <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+        <button class="lb-close" id="lbClose" aria-label="Close"><i class="fas fa-times"></i></button>
+        <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo"><i class="fas fa-chevron-left"></i></button>
+        <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+        <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo"><i class="fas fa-chevron-right"></i></button>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <a href="#home" class="go-top" id="goTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+
     <script>
-        // Preloader functionality
-        window.addEventListener('load', function () {
-            const preloader = document.querySelector('.preloader');
-            if (preloader) {
-                setTimeout(function () {
-                    preloader.classList.add('preloader-finish');
-                    setTimeout(function () {
-                        preloader.style.display = 'none';
+        (function () {
+            var $ = function (s, c) { return (c || document).querySelector(s); };
+            var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+            var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+            var clamp = function (v, a, b) { return Math.min(b, Math.max(a, v)); };
 
-                        // Initialize all animations and make elements visible immediately after preloader
-                        document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right, .zoom-in').forEach(function (element) {
-                            element.classList.add('active');
-                        });
+            $('#year').textContent = new Date().getFullYear();
 
-                        // Start counters immediately after preloader
-                        animateCounter('experienceCounter', 3, 1500);
-                        animateCounter('projectsCounter', 35, 2000);
-                        animateCounter('clientsCounter', 12000, 2500);
-                    }, 500);
-                }, 1500);
+            /* Preloader */
+            function hidePreloader() {
+                var p = $('#preloader');
+                if (!p || p.classList.contains('done')) return;
+                p.classList.add('done');
+                document.body.classList.add('ready');
+                setTimeout(function () { p.style.display = 'none'; }, 600);
             }
-        });
+            window.addEventListener('load', function () { setTimeout(hidePreloader, reduce ? 0 : 900); });
+            setTimeout(hidePreloader, 4000);
 
-        document.addEventListener('DOMContentLoaded', function () {
-            // Immediately make all content visible regardless of scroll position
-            document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right, .zoom-in').forEach(function (element) {
-                element.classList.add('active');
+            /* Theme */
+            var toggle = $('#themeToggle');
+            function syncIcon() {
+                var dark = document.documentElement.classList.contains('dark-mode');
+                toggle.innerHTML = dark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+                var m = $('meta[name="theme-color"]'); if (m) m.content = dark ? '#0b1f1e' : '#0f3d3a';
+            }
+            syncIcon();
+            toggle.addEventListener('click', function () {
+                var dark = document.documentElement.classList.toggle('dark-mode');
+                localStorage.setItem('theme', dark ? 'dark' : 'light');
+                syncIcon();
             });
 
-            // Hamburger menu toggle
-            const hamburger = document.getElementById('hamburger');
-            const navMenu = document.getElementById('navMenu');
-
-            if (hamburger && navMenu) {
-                hamburger.addEventListener('click', function () {
-                    hamburger.classList.toggle('active');
-                    navMenu.classList.toggle('active');
-                });
+            /* Mobile menu */
+            var burger = $('#hamburger'), menu = $('#navMenu');
+            function closeMenu() {
+                burger.classList.remove('active'); menu.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
             }
+            burger.addEventListener('click', function () {
+                var open = burger.classList.toggle('active');
+                menu.classList.toggle('active', open);
+                burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+            });
+            $$('a[href^="#"]').forEach(function (a) { a.addEventListener('click', closeMenu); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
 
-            // Theme toggle with localStorage support
-            const themeToggle = document.getElementById('themeToggle');
-            const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
-
-            // Check for saved theme preference or use system preference
-            const savedTheme = localStorage.getItem('theme');
-
-            if (savedTheme === 'dark' || (!savedTheme && prefersDarkScheme.matches)) {
-                document.documentElement.classList.add('dark-mode');
-                if (themeToggle) {
-                    themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+            /* Scroll: progress, header, go-top, active link, timeline fill */
+            var header = $('#header'), bar = $('#progressBar'), goTop = $('#goTop'), tl = $('#timeline');
+            var sections = $$('main section[id]'), links = $$('.nav-link');
+            var ticking = false;
+            function onScroll() {
+                ticking = false;
+                var y = window.scrollY, max = document.documentElement.scrollHeight - window.innerHeight;
+                bar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+                header.classList.toggle('scrolled', y > 40);
+                goTop.classList.toggle('active', y > 600);
+                var cur = '';
+                sections.forEach(function (s) { if (y + 160 >= s.offsetTop) cur = s.id; });
+                links.forEach(function (l) {
+                    var on = l.getAttribute('href') === '#' + cur;
+                    l.classList.toggle('active', on);
+                    if (on) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current');
+                });
+                if (tl) {
+                    var r = tl.getBoundingClientRect();
+                    tl.style.setProperty('--p', clamp((window.innerHeight * 0.55 - r.top) / r.height, 0, 1).toFixed(4));
+                }
+                /* gentle hero parallax */
+                if (!reduce && y < window.innerHeight) {
+                    document.documentElement.style.setProperty('--py', (y * 0.08).toFixed(1) + 'px');
                 }
             }
+            window.addEventListener('scroll', function () {
+                if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+            }, { passive: true });
+            window.addEventListener('resize', onScroll);
+            onScroll();
 
-            if (themeToggle) {
-                themeToggle.addEventListener('click', function () {
-                    document.documentElement.classList.toggle('dark-mode');
-                    if (document.documentElement.classList.contains('dark-mode')) {
-                        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
-                        localStorage.setItem('theme', 'dark');
-                    } else {
-                        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
-                        localStorage.setItem('theme', 'light');
-                    }
-                });
-            }
-
-            // Scroll progress bar
-            const progressBar = document.getElementById('progressBar');
-            const header = document.querySelector('.header');
-
-            if (progressBar) {
-                window.addEventListener('scroll', function () {
-                    const totalHeight = document.body.scrollHeight - window.innerHeight;
-                    const progress = (window.pageYOffset / totalHeight) * 100;
-                    progressBar.style.width = progress + '%';
-
-                    // Add scrolled class to header
-                    if (header && window.pageYOffset > 100) {
-                        header.classList.add('scrolled');
-                    } else if (header) {
-                        header.classList.remove('scrolled');
-                    }
-
-                    // Show/hide go to top button
-                    const goTop = document.getElementById('goTop');
-                    if (goTop) {
-                        if (window.pageYOffset > 300) {
-                            goTop.classList.add('active');
-                        } else {
-                            goTop.classList.remove('active');
-                        }
-                    }
-
-                    // Highlight active section in navigation
-                    highlightCurrentSection();
-                });
-
-                // Trigger scroll event to initialize progress bar and active section
-                window.dispatchEvent(new Event('scroll'));
-            }
-
-            // Go to top button
-            const goTop = document.getElementById('goTop');
-
-            if (goTop) {
-                goTop.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    window.scrollTo({
-                        top: 0,
-                        behavior: 'smooth'
+            /* Reveal on scroll */
+            var revealEls = $$('.reveal');
+            if ('IntersectionObserver' in window && !reduce) {
+                var io = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (e) {
+                        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
                     });
+                }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+                revealEls.forEach(function (el) {
+                    var sib = el.parentElement ? $$(':scope > .reveal', el.parentElement) : [];
+                    el.style.transitionDelay = Math.min(sib.indexOf(el), 5) * 70 + 'ms';
+                    io.observe(el);
+                });
+            } else {
+                revealEls.forEach(function (el) { el.classList.add('in'); });
+            }
+
+            /* Counters */
+            function count(el) {
+                var target = +el.dataset.target;
+                if (reduce) { el.textContent = target; return; }
+                var start = null, dur = 1400;
+                function step(ts) {
+                    if (!start) start = ts;
+                    var p = Math.min((ts - start) / dur, 1);
+                    el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+                    if (p < 1) requestAnimationFrame(step);
+                }
+                requestAnimationFrame(step);
+            }
+            if ('IntersectionObserver' in window) {
+                var co = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (e) {
+                        if (e.isIntersecting) { count(e.target); co.unobserve(e.target); }
+                    });
+                }, { threshold: 0.6 });
+                $$('.count').forEach(function (c) { c.textContent = '0'; co.observe(c); });
+            }
+
+            /* Hero: cursor glow, image tilt, magnetic buttons */
+            if (fine && !reduce) {
+                var hero = $('.hero'), frame = $('.hero-frame');
+                hero.addEventListener('pointermove', function (e) {
+                    var r = hero.getBoundingClientRect();
+                    hero.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+                    hero.style.setProperty('--my', (e.clientY - r.top) + 'px');
+                    var fr = frame.getBoundingClientRect();
+                    var dx = (e.clientX - (fr.left + fr.width / 2)) / window.innerWidth;
+                    var dy = (e.clientY - (fr.top + fr.height / 2)) / window.innerHeight;
+                    frame.style.setProperty('--ry', (dx * 10).toFixed(2) + 'deg');
+                    frame.style.setProperty('--rx', (-dy * 8).toFixed(2) + 'deg');
+                });
+                hero.addEventListener('pointerleave', function () {
+                    frame.style.setProperty('--ry', '0deg'); frame.style.setProperty('--rx', '0deg');
+                });
+                $$('.btn, .nav-cta').forEach(function (b) {
+                    b.addEventListener('pointermove', function (e) {
+                        var r = b.getBoundingClientRect();
+                        b.style.transform = 'translate(' + ((e.clientX - r.left - r.width / 2) * 0.18).toFixed(1) + 'px,' +
+                            ((e.clientY - r.top - r.height / 2) * 0.25).toFixed(1) + 'px)';
+                    });
+                    b.addEventListener('pointerleave', function () { b.style.transform = ''; });
                 });
             }
 
-            // Smooth scrolling for anchor links
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function (e) {
-                    e.preventDefault();
-
-                    const targetId = this.getAttribute('href');
-                    if (targetId === '#') return;
-
-                    const targetElement = document.querySelector(targetId);
-                    if (targetElement) {
-                        // Close mobile menu if open
-                        if (navMenu && navMenu.classList.contains('active')) {
-                            hamburger.classList.remove('active');
-                            navMenu.classList.remove('active');
-                        }
-
-                        // Smooth scroll to target
-                        window.scrollTo({
-                            top: targetElement.offsetTop - (header ? header.offsetHeight : 0),
-                            behavior: 'smooth'
-                        });
-                    }
+            /* Experience filter with live counts */
+            var filters = $$('.filter'), items = $$('.t-item'), years = $$('.t-year');
+            filters.forEach(function (btn) {
+                var f = btn.dataset.filter;
+                $('.fc', btn).textContent = f === 'all' ? items.length :
+                    items.filter(function (i) { return i.dataset.type === f; }).length;
+                btn.addEventListener('click', function () {
+                    filters.forEach(function (b) { b.classList.remove('active'); });
+                    btn.classList.add('active');
+                    items.forEach(function (it) {
+                        var show = f === 'all' || it.dataset.type === f;
+                        it.classList.toggle('hidden', !show);
+                        if (show) it.classList.add('in');
+                    });
+                    years.forEach(function (y) { y.classList.toggle('hidden', f !== 'all'); });
+                    onScroll();
                 });
             });
 
-            // Active navigation highlighting
-            function highlightCurrentSection() {
-                const sections = document.querySelectorAll('section');
-                const navLinks = document.querySelectorAll('.nav-link');
+            /* Toast + copy email */
+            var toast = $('#toast'), tt;
+            function say(msg) {
+                toast.textContent = msg; toast.classList.add('show');
+                clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove('show'); }, 2600);
+            }
+            $('#copyEmail').addEventListener('click', function () {
+                var mail = 'mercynzai06@gmail.com';
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText(mail).then(function () { say('Email address copied'); },
+                        function () { say(mail); });
+                } else { say(mail); }
+            });
 
-                let current = '';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop - (header ? header.offsetHeight : 0) - 100;
-                    const sectionHeight = section.offsetHeight;
-                    if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
-                        current = section.getAttribute('id');
-                    }
+            /* Lightbox */
+            var lb = $('#lightbox'), lbImg = $('#lbImg'), lbCap = $('#lbCap');
+            var shots = $$('.g-item'), idx = 0;
+            function show(i) {
+                idx = (i + shots.length) % shots.length;
+                var im = $('img', shots[idx]);
+                lbImg.src = im.currentSrc || im.src; lbImg.alt = im.alt;
+                lbCap.textContent = $('figcaption', shots[idx]).textContent;
+            }
+            function openLb(i) {
+                show(i);
+                if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
+            }
+            shots.forEach(function (f, i) {
+                f.addEventListener('click', function () { openLb(i); });
+                f.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(i); }
                 });
+            });
+            $('#lbClose').addEventListener('click', function () { lb.close(); });
+            $('#lbPrev').addEventListener('click', function () { show(idx - 1); });
+            $('#lbNext').addEventListener('click', function () { show(idx + 1); });
+            lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+            lb.addEventListener('keydown', function (e) {
+                if (e.key === 'ArrowLeft') show(idx - 1);
+                if (e.key === 'ArrowRight') show(idx + 1);
+            });
 
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (current && link.getAttribute('href') === `#${current}`) {
-                        link.classList.add('active');
-                    }
-                });
-            }
-
-            // Campaign filtering
-            const filterButtons = document.querySelectorAll('.campaign-filter');
-            const campaignCards = document.querySelectorAll('.campaign-card');
-
-            if (filterButtons.length && campaignCards.length) {
-                filterButtons.forEach(button => {
-                    button.addEventListener('click', function () {
-                        // Remove active class from all buttons
-                        filterButtons.forEach(btn => btn.classList.remove('active'));
-
-                        // Add active class to clicked button
-                        this.classList.add('active');
-
-                        const filterValue = this.getAttribute('data-filter');
-
-                        // Filter the campaigns
-                        campaignCards.forEach(card => {
-                            if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
-                                card.style.display = 'block';
-                            } else {
-                                card.style.display = 'none';
-                            }
-                        });
-                    });
-                });
-            }
-
-            // Contact form handling
-            const contactForm = document.getElementById('contactForm');
-            const formAlert = document.getElementById('formAlert');
-            const alertMessage = document.getElementById('alertMessage');
-            const alertClose = document.getElementById('alertClose');
-            const submitBtn = document.getElementById('submit-btn');
-
-            if (contactForm && formAlert && alertMessage) {
-                contactForm.addEventListener('submit', function (e) {
-                    e.preventDefault();
-
-                    // Show loading state
-                    submitBtn.classList.add('loading');
-
-                    // Simulate form submission (replace with actual form submission logic)
-                    setTimeout(function () {
-                        // Remove loading state
-                        submitBtn.classList.remove('loading');
-
-                        // Show success message
-                        formAlert.classList.add('active', 'success');
-                        alertMessage.textContent = 'Your message has been sent successfully!';
-
-                        // Reset form
-                        contactForm.reset();
-
-                        // Hide alert after 5 seconds
-                        setTimeout(function () {
-                            formAlert.classList.remove('active');
-                        }, 5000);
-                    }, 1500);
-                });
-
-                // Close alert on click
-                if (alertClose) {
-                    alertClose.addEventListener('click', function () {
-                        formAlert.classList.remove('active');
-                    });
-                }
-            }
-        });
-
-        // Initialize particles.js if available
-        window.addEventListener('load', function () {
-            if (typeof particlesJS !== 'undefined') {
-                // Hero background particles
-                if (document.getElementById('particles-js')) {
-                    particlesJS('particles-js', {
-                        particles: {
-                            number: { value: 80, density: { enable: true, value_area: 800 } },
-                            color: { value: '#28A745' },
-                            shape: { type: 'circle' },
-                            opacity: { value: 0.5, random: true },
-                            size: { value: 3, random: true },
-                            line_linked: { enable: true, distance: 150, color: '#28A745', opacity: 0.4, width: 1 },
-                            move: { enable: true, speed: 2, direction: 'none', random: true, straight: false, out_mode: 'out' }
-                        },
-                        interactivity: {
-                            detect_on: 'canvas',
-                            events: {
-                                onhover: { enable: true, mode: 'grab' },
-                                onclick: { enable: true, mode: 'push' }
-                            },
-                            modes: {
-                                grab: { distance: 140, line_linked: { opacity: 1 } },
-                                push: { particles_nb: 4 }
-                            }
-                        },
-                        retina_detect: true
-                    });
-                }
-
-                // Tech particles for hero image
-                if (document.getElementById('particles-tech')) {
-                    particlesJS('particles-tech', {
-                        particles: {
-                            number: { value: 15, density: { enable: true, value_area: 800 } },
-                            color: { value: '#ffffff' },
-                            shape: { type: 'circle' },
-                            opacity: { value: 0.8, random: true },
-                            size: { value: 4, random: true },
-                            line_linked: { enable: true, distance: 150, color: '#ffffff', opacity: 0.4, width: 1 },
-                            move: { enable: true, speed: 1, direction: 'none', random: true, straight: false, out_mode: 'out' }
-                        },
-                        retina_detect: true
-                    });
-                }
-            }
-        });
-
-        // Counter animation for statistics - ensure the counters run regardless of current page section
-        function animateCounter(elementId, targetValue, duration) {
-            const element = document.getElementById(elementId);
-            if (!element) return;
-
-            let startValue = 0;
-            const increment = targetValue / (duration / 16);
-
-            // If we're not looking at a counter in the viewport (e.g. refreshed on a different section),
-            // just set the value immediately
-            if (!isElementInViewport(element)) {
-                element.textContent = targetValue + (targetValue >= 1000 ? '+' : '+');
-                return;
-            }
-
-            function updateCounter() {
-                startValue += increment;
-                if (startValue < targetValue) {
-                    element.textContent = Math.ceil(startValue) + (targetValue >= 1000 ? '+' : '+');
-                    requestAnimationFrame(updateCounter);
-                } else {
-                    element.textContent = targetValue + (targetValue >= 1000 ? '+' : '+');
-                }
-            }
-
-            updateCounter();
-        }
-
-        // Helper function to check if an element is in the viewport
-        function isElementInViewport(el) {
-            const rect = el.getBoundingClientRect();
-            return (
-                rect.top >= 0 &&
-                rect.left >= 0 &&
-                rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
-                rect.right <= (window.innerWidth || document.documentElement.clientWidth)
-            );
-        }
+            /* Contact form -> mailto (no backend needed) */
+            var form = $('#contactForm'), note = $('#formNote');
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (!form.checkValidity()) { form.reportValidity(); return; }
+                var d = new FormData(form);
+                var subject = d.get('subject') || 'Message from portfolio website';
+                var body = d.get('message') + '\n\n' + d.get('name') + '\n' + d.get('email');
+                window.location.href = 'mailto:mercynzai06@gmail.com?subject=' + encodeURIComponent(subject) +
+                    '&body=' + encodeURIComponent(body);
+                note.textContent = 'Your email app should now be open. If not, write to mercynzai06@gmail.com directly.';
+            });
+        })();
     </script>
 </body>
 
